@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validations</title>
+</head>
+<body>
+    <ul>
+        <li><a href="index.html">back</a></li>
+    </ul>
+
+    <form action="/register">
+        <p>
+            <label for="username">username: </label>
+            <input type="text" name="username" id="username" required maxlength="20">
+        </p>
+
+        <p>
+            <label for="email">email: </label>
+            <input type="email" name="email" id="email" required>
+        </p>
+
+        <p>
+            <label for="password">password: </label>
+            <input type="password" name="password" id="password" required minlength="8">
+        </p>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+    
+</body>
+</html>

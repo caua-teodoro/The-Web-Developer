@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul>
+        <li><a href="index.html">back</a></li>
+    </ul>
+
+    <h2>More inputs</h2>
+
+    <form action="/tacos?">
+        <p>
+            <label for="agree">I agree to everything</label>
+            <input type="checkbox" name="agree_tos" id="agree">
+        </p>
+
+        <p>
+            <label for="s">S</label>
+            <input type="radio" name="size" id="s" value="S">
+            <label for="m">M</label>
+            <input type="radio" name="size" id="m" value="M">
+            <label for="l">L</label>
+            <input type="radio" name="size" id="l" value="L">
+        </p>
+
+        <p>
+            <label for="pet-select">Choose a pet:</label>
+
+            <select name="pets" id="pet-select">
+                <option value="">--Please choose an option--</option>
+                <option value="dog">Dog</option>
+                <option value="cat">Cat</option>
+                <option value="parrot">Parrot</option>
+            </select>
+        </p>
+        
+        <button type="submit">submit</button>
+    </form>
+    
+</body>
+</html>
