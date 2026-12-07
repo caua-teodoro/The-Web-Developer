@@ -1,0 +1,61 @@
+ul li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    font-size: 24px;
+    color: rgb(60, 60, 182);
+}
+
+a:hover {
+    color: palevioletred;
+    text-decoration: underline;
+}
+
+button {
+    background-color: whitesmoke;
+    border-radius: 5px;
+    color: black;
+}
+
+button:hover {
+    background-color: palevioletred;
+    color: white;
+    font-weight: 700;
+}
+
+button:active {
+    background-color: goldenrod;
+    color: white;
+    font-weight: 700;
+}
+
+.square {
+    width: 200px;
+    height: 200px;
+    background-color: black;
+}
+
+/*pseudo classes*/
+.square:nth-of-type(2n) {
+    background-color: red;
+}
+
+.square:nth-of-type(2) {
+    background-color: green;
+}
+
+/*pseudo elements*/
+h2::first-letter {
+    color: red;
+}
+
+p::first-line {
+    font-weight: 700;
+}
+
+p::selection {
+    background-color: rgb(227, 196, 18);
+    color: white;
+}

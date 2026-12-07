@@ -1,0 +1,65 @@
+* {
+    color: blue;
+}
+
+/*element selector*/
+h1, h2 {
+    color: palevioletred;
+}
+
+button {
+    background-color: azure;
+}
+/*id selector*/
+#btn-submit {
+    background-color: aliceblue;
+    border-radius: 5px;
+    color: green;
+}
+
+#css {
+    text-align: center;
+    color: blueviolet;
+}
+
+form label {
+    color: black;
+}
+
+
+/*class selector*/
+.square {
+    width: 200px;
+    height: 200px;
+    background-color: black;
+}
+
+.red {
+    background-color: red;
+}
+
+.green {
+    background-color: green;
+}
+
+/*Descedamt selector*/
+ul li a {
+    color: purple;
+}
+
+/*Adjacent Selector*/
+h1 + p {
+    color: red;
+}
+
+/*Direct-descendant selector*/
+div > p {
+    color: white;
+}
+
+/*Attribute selector*/
+input[type="text"] {
+    color: red;
+    width: 200px;
+    border-color: red;
+}
