@@ -1,0 +1,25 @@
+section {
+    background-color: rgb(65, 35, 92);
+    width: 400px;
+    height: 400px;
+}
+
+div {
+    background-color: blueviolet;
+    width: 50%; /*half the width of the parent*/
+    height: 50%;
+}
+
+h1 {
+    font-size: 40px;
+    border: 1px solid black;
+    line-height: 200%; /*half the font-size of the element itself*/
+}
+
+article {
+    font-size: 30px;
+}
+
+article p {
+    font-size: 0.8em;
+}

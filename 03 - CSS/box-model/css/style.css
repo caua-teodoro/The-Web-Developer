@@ -1,0 +1,37 @@
+/*
+* {
+    margin: 0;
+    padding: 0;
+}
+*/
+
+h2 {
+    color: white;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    background-color: black;
+}
+
+.box2 {
+    width: 200px;
+    height: 200px;
+    background-color: red;
+}
+
+.p1 {
+    padding: 20px; /*apply to all four sides*/
+}
+
+.p2 {
+    padding: 50px 20px; /*apply vertical | horizontal*/
+}
+
+/*padding: 1px 2px 2px -> Top | Horizontal | Bottom*/
+/*padding: 1px 2px 2px -> Top | Right | Bottom | Bottom*/
+
+.m1 {
+    margin-bottom: 20px;
+}

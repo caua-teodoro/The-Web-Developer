@@ -1,0 +1,46 @@
+* {
+    color: rgb(12, 12, 90);
+}
+
+ul li {
+    list-style: none;
+}
+
+a {
+    font-size: 24px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: palevioletred;
+    text-decoration: underline;
+}
+
+div {
+    /*content box*/
+    width: 200px;
+    height: 200px;
+    background-color: rgba(225, 16, 16, 0.251);
+}
+
+.border-one {
+    border-width: 5px;
+    border-color: black;
+    border-style: solid;
+
+    box-sizing: border-box;
+}
+
+.border-two {
+    border-color: green;
+    border-width: 5px;
+    border-style: dashed;
+
+}
+
+.border-three {
+    border: 3px solid red;
+    border-right: dashed;
+    box-sizing: border-box;
+    border-radius: 10px;
+}

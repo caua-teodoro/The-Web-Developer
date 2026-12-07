@@ -1,0 +1,31 @@
+h1 {
+    background-color: beige;
+    display: inline;
+}
+
+p {
+    margin-bottom: 50px;
+}
+
+span {
+    background-color: palevioletred;
+    width: 400px;
+    /*Inline elements width and height is ignored*/
+    margin-left: 40px;
+    padding: 50px;
+}
+
+.span {
+    background-color: palevioletred;
+    width: 200px;
+    /*block and Inline-block elements width and height is respected*/
+    display: inline-block;
+    margin-left: 40px;
+    padding: 50px;
+}
+
+/*
+inline:
+block:
+inline-block
+*/
