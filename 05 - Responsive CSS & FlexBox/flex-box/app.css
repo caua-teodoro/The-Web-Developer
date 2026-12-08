@@ -1,0 +1,66 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+h1 {
+    text-align: center;
+}
+#container {
+    background-color: #003049;
+    width: 90%;
+    height: 500px;
+    margin: 0 auto;
+    border: 5px solid #003049;
+    display: flex;
+    flex-direction: row; /*decide on the MAIN AXIS direction in our container*/
+    /*flex-direction: row, row-reverse, column, column-reverse*/
+
+    /*
+    justify:content: flex-start | flex-end | center | space-between | space-around | space-evenly
+    -> how the content is distributed across the MAIN AXIS
+    */
+    justify-content: center;
+
+    flex-wrap: wrap; /* nowrap | wrap-reverse CROSS AXIS is inverted*/
+
+
+    /*Align-itemns is going to distribute space or distribute our items along the CROSS AXIS*/
+    align-items: flex-start; /*flex-start | center | flex-end | baseline*/
+    /*CROSS AXIS*/
+    align-content: space-between; /* center, space-between; just works with wrap or wrap-reverse*/
+
+}
+
+#container div {
+    width: 200px;
+    height: 200px;
+    /*
+    flex-basis: Defines the initial size of an element before additional space is distributed;
+    flex-grow: Controls the amount of available space an element should take up. Accepts a unit-less number value.
+    flex-shrink: If items are larger than the container, they shrink according to flex-shrink
+    */
+}
+
+/*
+div:nth-of-type(4) {
+    align-self: flex-end;
+}
+*/
+
+main {
+    width: 90%;
+    margin: 0 auto;
+    border: 5px solid black;
+    height: 400px;
+    display: flex;
+}
+
+.sidebar {
+    background-color: blueviolet;
+    flex: 1 2 300px;
+    border: 2px solid white;
+}
+
+.maincontent {
+    background-color: aquamarine;
+    flex: 2 1 600px; /*grow | shrink | basis*/
+}
