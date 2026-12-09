@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+    <title>Facebook - Login</title>
+    <link rel="stylesheet" href="css/app.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#" class="logo">facebook</a>
+
+            <nav class="navbar" aria-label="Acesso à conta">
+                <form class="login-form" action="#" method="post">
+                    <div class="login-field">
+                        <label for="login-email">Email or Phone</label>
+                        <input id="login-email" type="text" class="login-input" />
+                        <label class="login-remember">
+                            <input type="checkbox" checked />
+                            <span>Keep me logged in</span>
+                        </label>
+                    </div>
+
+                    <div class="login-field">
+                        <label for="login-pass">Password</label>
+                        <input id="login-pass" type="password" class="login-input" />
+                        <a href="#" class="login-forgot">Forgot your password?</a>
+                    </div>
+
+                    <button type="submit" class="login-btn">Log In</button>
+                </form>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content-wrapper">
+        <div class="container content">
+            <section class="left-col" aria-labelledby="connect-title">
+                <h2 id="connect-title" class="connect-title">
+                    Connect with friends and the world around you on Facebook.
+                </h2>
+
+                <ul class="feature-list">
+                    <li class="feature-item">
+                        <img src="https://fbcdn-dragon-a.akamaihd.net/hphotos-ak-xap1/t39.2365-6/851565_602269956474188_918638970_n.png"
+                            alt="" class="feature-icon" />
+                        <p><strong>See photos and updates</strong> <span>from friends in News Feed</span></p>
+                    </li>
+                    <li class="feature-item">
+                        <img src="https://fbcdn-dragon-a.akamaihd.net/hphotos-ak-xap1/t39.2365-6/851585_216271631855613_2121533625_n.png"
+                            alt="" class="feature-icon" />
+                        <p><strong>Share what's new</strong> <span>in your life on your timeline</span></p>
+                    </li>
+                    <li class="feature-item">
+                        <img src="https://fbcdn-dragon-a.akamaihd.net/hphotos-ak-xap1/t39.2365-6/851558_160351450817973_1678868765_n.png"
+                            alt="" class="feature-icon" />
+                        <p><strong>Find more</strong> <span>of what you're looking for with graph search</span></p>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="right-col" aria-labelledby="signup-title">
+                <h1 id="signup-title" class="signup-title">Sign Up</h1>
+                <p class="signup-subtitle">It's free and always will be</p>
+
+                <form class="signup-form" action="#" method="post">
+                    <div class="name-row">
+                        <input type="text" class="field-input" placeholder="First name" aria-label="First name" />
+                        <input type="text" class="field-input" placeholder="Last name" aria-label="Last name" />
+                    </div>
+
+                    <input type="text" class="field-input" placeholder="Email or mobile number"
+                        aria-label="Email or mobile number" />
+                    <input type="text" class="field-input" placeholder="Re-enter email or mobile number"
+                        aria-label="Re-enter email or mobile number" />
+                    <input type="password" class="field-input" placeholder="New password" aria-label="New password" />
+
+                    <fieldset class="bday-group">
+                        <legend class="bday-label">Birthday</legend>
+                        <div class="bday-row">
+                            <div class="selects">
+                                <select aria-label="Month" class="select-input">
+                                    <option value="0" selected>Month</option>
+                                    <option value="1">Jan</option>
+                                    <option value="2">Feb</option>
+                                </select>
+                                <select aria-label="Day" class="select-input">
+                                    <option value="0" selected>Day</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                </select>
+                                <select aria-label="Year" class="select-input">
+                                    <option value="0" selected>Year</option>
+                                    <option value="2010">2010</option>
+                                    <option value="2009">2009</option>
+                                </select>
+                            </div>
+                            <a href="#" class="why-link">Why do I need to provide my birthday?</a>
+                        </div>
+                    </fieldset>
+
+                    <div class="gender-row">
+                        <label><input type="radio" name="gender" value="female" /> Female</label>
+                        <label><input type="radio" name="gender" value="male" /> Male</label>
+                    </div>
+
+                    <p class="agree-text">
+                        By clicking Sign Up, you agree to our <a href="#">Terms</a> and that you have read our
+                        <a href="#">Data Use Policy</a>, including our <a href="#">Cookie Use</a>.
+                    </p>
+
+                    <button type="submit" class="signup-btn">Sign Up</button>
+
+                    <p class="create-page">
+                        <a href="#">Create a Page</a> for a celebrity, band or business.
+                    </p>
+                </form>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>
