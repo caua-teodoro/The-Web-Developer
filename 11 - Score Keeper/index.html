@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placar</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="section">
+        <div class="container">
+            <section class="score-card card">
+                <header class="card-header">
+                    <p class="card-header-title">Placar da partida</p>
+                    <div class="status-tag" id="gameStatus">Primeiro a vencer</div>
+                </header>
+
+                <div class="card-content">
+                    <div class="columns is-mobile is-variable is-3 mb-5">
+                        <div class="column">
+                            <div class="player-panel">
+                                <p class="player-name">Jogador 1</p>
+                                <p class="score" id="p1Display">0</p>
+                            </div>
+                        </div>
+
+                        <div class="column is-narrow score-divider">
+                            <span>:</span>
+                        </div>
+
+                        <div class="column">
+                            <div class="player-panel">
+                                <p class="player-name">Jogador 2</p>
+                                <p class="score" id="p2Display">0</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label class="label" for="score-select">Pontos para vencer</label>
+                        <div class="control">
+                            <div class="select is-fullwidth">
+                                <select name="scores" id="score-select">
+                                    <option value="3" selected>3 pontos</option>
+                                    <option value="4">4 pontos</option>
+                                    <option value="5">5 pontos</option>
+                                    <option value="6">6 pontos</option>
+                                    <option value="7">7 pontos</option>
+                                    <option value="8">8 pontos</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="card-footer score-actions">
+                    <button id="p1Button" class="button is-primary is-large">+1 Jogador 1</button>
+                    <button id="p2Button" class="button is-info is-large">+1 Jogador 2</button>
+                    <button id="reset" class="button is-light is-large">Reiniciar</button>
+                </footer>
+            </section>
+        </div>
+    </main>
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
