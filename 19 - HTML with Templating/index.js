@@ -33,7 +33,7 @@ app.get('/r/:subreddit', (req, res) => {
 
 app.get('/random', (req, res) => {
     const num = Math.floor(Math.random() * 100) + 1;
-    res.render('random', { rand: num });
+    res.render('random', { rand: num, title: 'Random Number Generator' });
 });
 
 app.listen(port, () => {
