@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comments</title>
+</head>
+
+<body>
+    <h1>Comments</h1>
+    <ul>
+        <% comments.forEach(comment => { %>
+            <li>
+                <%= comment.comment %> -
+                    <b>
+                        <%= comment.username %>
+                    </b>
+                    <a href="/comments/<%=comment.id%>">details</a>
+                    <form style="display: inline-block;" action="/comments/<%=comment.id%>/?_method=DELETE" method="post">
+                        <button>delete</button>
+                    </form>
+            </li>
+            <% }) %>
+    </ul>
+
+    <a href="/comments/new">new comment</a>
+
+</body>
+
+</html>
